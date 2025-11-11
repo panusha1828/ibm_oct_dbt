@@ -1,0 +1,95 @@
+[0m12:31:38.414909 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221B906F7D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221BD2072F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221BD1591F0>]}
+
+
+============================== 12:31:38.414909 | 9683bb20-ea23-4910-9711-f68181b4efdf ==============================
+[0m12:31:38.414909 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:31:38.427654 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'use_colors': 'True', 'write_json': 'True', 'profiles_dir': 'C:\\Users\\PeruriAnusha\\.dbt', 'printer_width': '80', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt init jaffle', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m12:31:38.507247 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\PeruriAnusha\.dbt
+[0m12:31:38.515073 [debug] [MainThread]: Starter project path: C:\Users\PeruriAnusha\miniconda3\envs\env-dbt\Lib\site-packages\dbt\include\starter_project
+[0m12:31:38.571066 [info ] [MainThread]: 
+Your new dbt project "jaffle" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:31:38.571066 [info ] [MainThread]: Setting up your profile.
+[0m12:32:38.694341 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m12:32:38.694341 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m12:32:38.696360 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m12:48:52.057894 [error] [MainThread]: Encountered an error:
+
+[0m12:48:52.075724 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\PeruriAnusha\miniconda3\envs\env-dbt\Lib\site-packages\dbt\cli\requires.py", line 178, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PeruriAnusha\miniconda3\envs\env-dbt\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PeruriAnusha\miniconda3\envs\env-dbt\Lib\site-packages\dbt\cli\main.py", line 483, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "C:\Users\PeruriAnusha\miniconda3\envs\env-dbt\Lib\site-packages\dbt\task\init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "C:\Users\PeruriAnusha\miniconda3\envs\env-dbt\Lib\site-packages\dbt\task\init.py", line 262, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "C:\Users\PeruriAnusha\miniconda3\envs\env-dbt\Lib\site-packages\dbt\task\init.py", line 179, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "C:\Users\PeruriAnusha\miniconda3\envs\env-dbt\Lib\site-packages\dbt\task\init.py", line 163, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PeruriAnusha\miniconda3\envs\env-dbt\Lib\site-packages\dbt\task\init.py", line 129, in generate_target_from_input
+    target[key] = click.prompt(
+                  ^^^^^^^^^^^^^
+  File "C:\Users\PeruriAnusha\miniconda3\envs\env-dbt\Lib\site-packages\click\termui.py", line 168, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PeruriAnusha\miniconda3\envs\env-dbt\Lib\site-packages\click\termui.py", line 151, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m12:48:52.075724 [debug] [MainThread]: Command `dbt init` failed at 12:48:52.075724 after 1033.98 seconds
+[0m12:48:52.075724 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221BD99AB70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221BF3EFB00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221BF4EBFE0>]}
+[0m12:48:52.075724 [debug] [MainThread]: Flushing usage events
+[0m12:48:53.652953 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:49:54.644249 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA52B12990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA55E3F0E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA55E3CCE0>]}
+
+
+============================== 12:49:54.660140 | 53cf37f2-d7b7-449f-a1e0-1b06164e5b20 ==============================
+[0m12:49:54.660140 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:49:54.660140 [debug] [MainThread]: running dbt with arguments {'profiles_dir': 'C:\\Users\\PeruriAnusha\\.dbt', 'invocation_command': 'dbt init mkmall', 'target_path': 'None', 'no_print': 'None', 'printer_width': '80', 'warn_error': 'None', 'log_path': 'logs', 'partial_parse': 'True', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m12:49:54.724122 [debug] [MainThread]: Starter project path: C:\Users\PeruriAnusha\miniconda3\envs\env-dbt\Lib\site-packages\dbt\include\starter_project
+[0m12:49:54.772720 [info ] [MainThread]: 
+Your new dbt project "mkmall" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:49:54.772720 [info ] [MainThread]: Setting up your profile.
+[0m12:50:01.221924 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m12:50:01.221924 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m12:50:01.221924 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m12:53:21.706426 [info ] [MainThread]: Profile mkmall written to C:\Users\PeruriAnusha\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m12:53:21.706426 [debug] [MainThread]: Command `dbt init` succeeded at 12:53:21.706426 after 207.39 seconds
+[0m12:53:21.706426 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA55A002F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA57A53A40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA57B4B380>]}
+[0m12:53:21.706426 [debug] [MainThread]: Flushing usage events
+[0m12:53:23.520285 [debug] [MainThread]: An error was encountered while trying to flush usage events
